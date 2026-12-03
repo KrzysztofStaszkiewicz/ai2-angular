@@ -1,0 +1,17 @@
+input {
+  margin-right: 5px;
+}
+
+button {
+  cursor: pointer;
+}
+
+li {
+  margin: 8px 0;
+}
+
+li a {
+  margin-left: 10px;
+  color: blue;
+  cursor: pointer;
+}
