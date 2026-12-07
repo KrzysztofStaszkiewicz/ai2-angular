@@ -1,0 +1,31 @@
+.header {
+  background-color: #303f91;
+  color: white;
+  padding: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.content {
+  padding: 25px;
+  min-height: 400px;
+}
+
+.footer {
+  background-color: #00804b;
+  color: white;
+  padding: 12px;
+  margin-top: 20px;
+}
+.header a {
+  color: white;
+  margin-right: 8px;
+  text-decoration: none;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}

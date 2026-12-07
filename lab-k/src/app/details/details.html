@@ -1,0 +1,13 @@
+<h2>Details</h2>
+
+@if (person) {
+  <p><strong>ID:</strong> {{ personId }}</p>
+  <p><strong>Name:</strong> {{ person.firstName }}</p>
+  <p><strong>Surname:</strong> {{ person.lastName }}</p>
+  <p><strong>Age:</strong> {{ person.age }}</p>
+  <p><strong>City:</strong> {{ person.address.city }}</p>
+  <p><strong>Street:</strong> {{ person.address.street }}</p>
+  <p><strong>Postal code:</strong> {{ person.address.postCode }}</p>
+} @else {
+  <p>Couldn't find a person with this ID.</p>
+}
