@@ -1,0 +1,8 @@
+body {
+  background: url("https://placehold.co/100x100/FFFFFF/ADADAD/png?text=55782");
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

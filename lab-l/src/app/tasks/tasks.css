@@ -1,0 +1,59 @@
+.container {
+  max-width: 850px;
+  margin: 20px auto;
+}
+.new-task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: end;
+  margin-bottom: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+input {
+  padding: 8px;
+}
+button {
+  padding: 9px 15px;
+  cursor: pointer;
+}
+.tasks {
+  margin-top: 10px;
+}
+.task {
+  display: grid;
+  grid-template-columns: 1fr 130px 40px;
+  align-items: center;
+  border: 1px solid #999;
+  background: white;
+  padding: 8px;
+  margin-bottom: 6px;
+}
+.title {
+  font-size: 14px;
+}
+.deadline span {
+  background: orange;
+  padding: 5px;
+  border-radius: 6px;
+  font-size: 11px;
+}
+.actions {
+  text-align: center;
+}
+.completed .title {
+  text-decoration: line-through;
+  color: gray;
+}
+.archive-button {
+  background: #303b83;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 15px;
+  cursor: pointer;
+}
